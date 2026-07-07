@@ -1,13 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
- */
+
 package com.mycompany.practicaarquitecturas.modelo;
 
-/**
- *
- * @author U
- */
+
 public interface Humano {
+    // constantes -> final y un valor 
+   // metodo declarados no implementados terminan en;
     
+    public void indentificacio();
 }
