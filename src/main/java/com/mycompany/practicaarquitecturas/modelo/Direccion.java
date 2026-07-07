@@ -56,7 +56,7 @@ public class Direccion extends Pais {
         sb.append("calle=").append(calle);
         sb.append(", ciudad=").append(ciudad);
         sb.append(", codigoPostal=").append(codigoPostal);
-        sb.append(", pais=").append(pais);
+        sb.append(", pais=").append(pais.getNombre());
         sb.append('}');
         return sb.toString();
     }
