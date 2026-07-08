@@ -3,8 +3,10 @@ package com.mycompany.practicaarquitecturas.modelo;
 
 
 public interface Humano {
-    // constantes -> final y un valor 
-   // metodo declarados no implementados terminan en;
+    //2 cosas
+    //1 CONSTANTES -> FINAL Y UN VALOR
+    //MÉTODOS DECLARADOS NO IMPLEMENTADOS TERMINAN EN ;
     
-    public void indentificacio();
+    public void identificacion();
+    
 }

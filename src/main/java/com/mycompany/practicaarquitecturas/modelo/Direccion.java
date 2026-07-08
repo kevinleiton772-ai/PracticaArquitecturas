@@ -1,7 +1,8 @@
 
 package com.mycompany.practicaarquitecturas.modelo;
 
-public class Direccion extends Pais {
+
+public class Direccion {
     private String calle;
     private String ciudad;
     private int codigoPostal;
@@ -21,28 +22,28 @@ public class Direccion extends Pais {
         return calle;
     }
 
-    public String getCiudad() {
-        return ciudad;
-    }
-
-    public int getCodigoPostal() {
-        return codigoPostal;
-    }
-
-    public Pais getPais() {
-        return pais;
-    }
-
     public void setCalle(String calle) {
         this.calle = calle;
+    }
+
+    public String getCiudad() {
+        return ciudad;
     }
 
     public void setCiudad(String ciudad) {
         this.ciudad = ciudad;
     }
 
+    public int getCodigoPostal() {
+        return codigoPostal;
+    }
+
     public void setCodigoPostal(int codigoPostal) {
         this.codigoPostal = codigoPostal;
+    }
+
+    public Pais getPais() {
+        return pais;
     }
 
     public void setPais(Pais pais) {
@@ -51,14 +52,11 @@ public class Direccion extends Pais {
 
     @Override
     public String toString() {
-        StringBuilder sb = new StringBuilder();
-        sb.append("Direccion{");
-        sb.append("calle=").append(calle);
-        sb.append(", ciudad=").append(ciudad);
-        sb.append(", codigoPostal=").append(codigoPostal);
-        sb.append(", pais=").append(pais.getNombre());
-        sb.append('}');
-        return sb.toString();
-    }
-
+    return "Calle: " + calle + "\n"
+            + "Ciudad: " + ciudad + "\n"
+            + "Código Postal: " + codigoPostal + "\n"
+            + "País: " + pais.getNombre();
+}
+    
+    
 }

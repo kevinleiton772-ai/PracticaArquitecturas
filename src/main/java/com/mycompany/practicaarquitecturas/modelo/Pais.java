@@ -1,6 +1,7 @@
 
 package com.mycompany.practicaarquitecturas.modelo;
 
+
 public class Pais {
     private String nombre;
     private String capital;
@@ -17,12 +18,12 @@ public class Pais {
         return nombre;
     }
 
-    public String getCapital() {
-        return capital;
-    }
-
     public void setNombre(String nombre) {
         this.nombre = nombre;
+    }
+
+    public String getCapital() {
+        return capital;
     }
 
     public void setCapital(String capital) {
@@ -31,9 +32,9 @@ public class Pais {
 
     @Override
     public String toString() {
-        return "Pais{" + "nombre=" + nombre + ", capital=" + capital + '}';
+        return "\n"+"-----Pais-----" +"\n"+ "nombre=" + nombre + "\n capital=" + capital;
     }
-    
+  
     
     
 }
